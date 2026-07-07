@@ -1,6 +1,8 @@
-# IBO IVR-10 dla ESPHome
+# IBO IVR-10 (and other brands of OEM Wasinex VFA-10 VFDs) dla ESPHome
 
 Język: Polski | [English](README.en.md)
+
+![Dashboard IBO IVR-10](docs/images/screenshot.png)
 
 Kompatybilne urządzenia, na przykład niektóre warianty OEM z rodziny Wasinex VFA-10, mogą występować w dwóch wariantach komunikacji RS485: z publicznym protokołem Modbus albo z wewnętrznym protokołem pracy grupowej pomp. Ten komponent jest przeznaczony do odczytu parametrów z urządzenia z firmware do pracy grupowej i działa przez udawanie dodatkowej pompy w grupie.
 
