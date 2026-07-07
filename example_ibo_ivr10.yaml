@@ -1,0 +1,46 @@
+external_components:
+  - source:
+      type: git
+      url: https://github.com/arturzx/esphome-ibo-ivr10.git
+      ref: master
+    components: [ibo_ivr10]
+
+uart:
+  - id: rs485_uart
+    tx_pin: GPIO17
+    rx_pin: GPIO18
+    baud_rate: 9600
+    stop_bits: 1
+    data_bits: 8
+    parity: NONE
+
+ibo_ivr10:
+  id: ivr10
+  uart_id: rs485_uart
+
+  connectivity:
+    name: "Connectivity"
+
+  pressure:
+    name: "Pressure"
+
+  pressure_setpoint:
+    name: "Pressure Setpoint"
+
+  pressure_deviation:
+    name: "Pressure Deviation"
+
+  running:
+    name: "Running"
+
+  saturated:
+    name: "Saturated"
+
+  regulator_output:
+    name: "Regulator Output"
+
+  frequency:
+    name: "Frequency"
+
+  state:
+    name: "State"
